@@ -19,10 +19,10 @@ $cor-borda-clara: #e5e7eb;
 
 // Espaçamentos
 $espacamento-pequeno: 1rem;
-$espacamento-medio: 1.5rem;
-$espacamento-grande: 2rem;
-$espacamento-extra-grande: 4rem;
-$espacamento-secao: 5rem;
+$espacamento-medio: $espacamento-pequeno * 1.5;
+$espacamento-grande: $espacamento-pequeno * 2;
+$espacamento-extra-grande: $espacamento-pequeno * 4;
+$espacamento-secao: $espacamento-pequeno * 5;
 
 // Fontes
 $fonte-principal: Arial, Helvetica, sans-serif;

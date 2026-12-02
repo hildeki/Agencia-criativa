@@ -24,3 +24,15 @@ img {
     height: auto;
     display: block;
 }
+
+// Estilos gerais das seções
+.section {
+    padding: v.$espacamento-secao 8%;
+
+    &__title {
+        font-size: v.$tamanho-fonte-titulo;
+        margin-bottom: v.$espacamento-grande;
+        text-align: center;
+        color: v.$cor-titulo;
+    }
+}
