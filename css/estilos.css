@@ -198,9 +198,9 @@ img {
 .contact__button {
   border-radius: 2rem;
   font-weight: bold;
+  transition: background-color 0.3s ease;
   background-color: #4f46e5;
   color: #ffffff;
-  transition: background-color 0.3s ease;
   margin-top: 1rem;
   padding: 0.9rem;
   border: none;
@@ -216,6 +216,29 @@ img {
   background-color: #111827;
   color: #ffffff;
   text-align: center;
+}
+
+.button {
+  border-radius: 2rem;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  display: inline-block;
+  padding: 0.9rem 1.6rem;
+  text-decoration: none;
+}
+.button--primary {
+  background-color: #4f46e5;
+  color: #ffffff;
+}
+.button--primary:hover {
+  background-color: #3730a3;
+  transform: translateY(-0.2rem);
+}
+
+.card {
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.06);
 }
 
 /*# sourceMappingURL=estilos.css.map */

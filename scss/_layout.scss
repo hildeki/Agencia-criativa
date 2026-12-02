@@ -192,6 +192,7 @@
 
   &__button {
     @include m.botao-base;
+    @include m.botao-primario;
 
     margin-top: v.$espacamento-pequeno;
     padding: 0.9rem;
