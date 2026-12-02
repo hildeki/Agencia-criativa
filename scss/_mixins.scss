@@ -27,3 +27,10 @@
     background-color: v.$cor-primaria;
     color: v.$cor-branca;
 }
+
+// Mixin para responsividade
+@mixin responsivo($breakpoint) {
+    @media (max-width: $breakpoint) {
+        @content;
+    }
+}

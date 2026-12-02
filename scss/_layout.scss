@@ -212,3 +212,73 @@
   color: v.$cor-branca;
   text-align: center;
 }
+ 
+// Responsividade - Tablet
+@include m.responsivo(v.$breakpoint-tablet) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+
+        &__text {
+            margin-left: auto;
+            margin-right: auto;
+        }
+    }
+
+    .services {
+        &__grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    .about__values,
+    .testimonials__list,
+    .contact__content {
+        flex-direction: column;
+    }
+}
+
+// Responsividade - Mobile
+@include m.responsivo(v.$breakpoint-mobile) {
+    html {
+        font-size: 15px;
+    }
+
+    .section,
+    .hero {
+        padding: v.$espacamento-extra-grande 6%;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+
+        &__nav {
+            width: 100%;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        &__link {
+            width: 100%;
+            padding: 0.6rem 0;
+            border-bottom: 0.1rem solid v.$cor-borda-clara;
+        }
+    }
+
+    .hero {
+        min-height: auto;
+    }
+
+    .services {
+        &__grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .section {
+        &__title {
+            font-size: v.$tamanho-fonte-subtitulo;
+        }
+    }
+}

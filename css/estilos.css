@@ -218,6 +218,56 @@ img {
   text-align: center;
 }
 
+@media (max-width: 1024px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero__text {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .services__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .about__values,
+  .testimonials__list,
+  .contact__content {
+    flex-direction: column;
+  }
+}
+@media (max-width: 600px) {
+  html {
+    font-size: 15px;
+  }
+  .section,
+  .hero {
+    padding: 4rem 6%;
+  }
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .header__nav {
+    width: 100%;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  .header__link {
+    width: 100%;
+    padding: 0.6rem 0;
+    border-bottom: 0.1rem solid #e5e7eb;
+  }
+  .hero {
+    min-height: auto;
+  }
+  .services__grid {
+    grid-template-columns: 1fr;
+  }
+  .section__title {
+    font-size: 1.7rem;
+  }
+}
 .button {
   border-radius: 2rem;
   font-weight: bold;
